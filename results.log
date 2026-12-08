@@ -1,0 +1,64 @@
+
+--- 05.12.2026 18:57:42 ---
+Test case: normal
+Output:
+Connecting to host 192.142.0.100, port 5201
+[  4] local 192.142.0.32 port 52447 connected to 192.142.0.100 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-1.01   sec  66.6 MBytes   551 Mbits/sec                  
+[  4]   1.01-2.01   sec  85.1 MBytes   714 Mbits/sec                  
+[  4]   2.01-3.00   sec  96.4 MBytes   820 Mbits/sec                  
+[  4]   3.00-4.00   sec   101 MBytes   843 Mbits/sec                  
+[  4]   4.00-5.01   sec  95.5 MBytes   799 Mbits/sec                  
+[  4]   5.01-6.01   sec  77.1 MBytes   645 Mbits/sec                  
+[  4]   6.01-7.02   sec  68.5 MBytes   571 Mbits/sec                  
+[  4]   7.02-8.00   sec  92.1 MBytes   784 Mbits/sec                  
+[  4]   8.00-9.00   sec  95.2 MBytes   799 Mbits/sec                  
+[  4]   9.00-10.01  sec  78.6 MBytes   650 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-10.01  sec   856 MBytes   717 Mbits/sec                  sender
+[  4]   0.00-10.03  sec   855 MBytes   716 Mbits/sec                  receiver
+
+iperf Done.
+Errors:
+No errors
+
+--- 05.12.2026 19:29:51 ---
+Test case: limited
+Output:
+Connecting to host 192.142.0.100, port 5201
+[  4] local 192.142.0.32 port 62819 connected to 192.142.0.100 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-1.00   sec  1.25 MBytes  10.5 Mbits/sec                  
+[  4]   1.00-2.01   sec  1.12 MBytes  9.40 Mbits/sec                  
+[  4]   2.01-3.00   sec  1.25 MBytes  10.5 Mbits/sec                  
+[  4]   3.00-4.02   sec  1.25 MBytes  10.4 Mbits/sec                  
+[  4]   4.02-5.01   sec  1.12 MBytes  9.46 Mbits/sec                  
+[  4]   5.01-6.01   sec  1.25 MBytes  10.5 Mbits/sec                  
+[  4]   6.01-7.01   sec  1.12 MBytes  9.45 Mbits/sec                  
+[  4]   7.01-8.01   sec  1.25 MBytes  10.5 Mbits/sec                  
+[  4]   8.01-9.01   sec  1.12 MBytes  9.41 Mbits/sec                  
+[  4]   9.01-10.01  sec  1.25 MBytes  10.5 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-10.01  sec  12.0 MBytes  10.1 Mbits/sec                  sender
+[  4]   0.00-10.01  sec  12.0 MBytes  10.1 Mbits/sec                  receiver
+
+iperf Done.
+Errors:
+No errors
+
+--- 05.12.2026 19:38:07 ---
+Test case: wrong_port
+Output:
+No output
+Errors:
+iperf3: error - unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused
+
+--- 05.12.2026 19:39:27 ---
+Test case: wrong_port
+Output:
+No output
+Errors:
+iperf3: error - unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused
